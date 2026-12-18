@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0090-subsets-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
@@ -15,4 +16,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0977-squares-of-a-sorted-array) |
+## Backtracking
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0090-subsets-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
