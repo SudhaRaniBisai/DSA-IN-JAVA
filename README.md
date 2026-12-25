@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0079-word-search](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0216-combination-sum-iii) |
 | [0977-squares-of-a-sorted-array](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0977-squares-of-a-sorted-array) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0079-word-search](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0216-combination-sum-iii) |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0079-word-search](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0131-palindrome-partitioning) |
 ## Dynamic Programming
 |  |
@@ -53,4 +56,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0002-add-two-numbers) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0079-word-search) |
+## Matrix
+|  |
+| ------- |
+| [0079-word-search](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
