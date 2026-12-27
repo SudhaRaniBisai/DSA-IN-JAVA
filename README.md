@@ -9,11 +9,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0090-subsets-ii) |
 | [0164-maximum-gap](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0164-maximum-gap) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0216-combination-sum-iii](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0216-combination-sum-iii) |
 | [0977-squares-of-a-sorted-array](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0977-squares-of-a-sorted-array](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
@@ -78,4 +80,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0164-maximum-gap) |
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
