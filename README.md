@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0090-subsets-ii) |
+| [0164-maximum-gap](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0164-maximum-gap) |
 | [0216-combination-sum-iii](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0216-combination-sum-iii) |
 | [0977-squares-of-a-sorted-array](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0164-maximum-gap) |
 | [0977-squares-of-a-sorted-array](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0977-squares-of-a-sorted-array) |
 ## Backtracking
 |  |
@@ -64,4 +66,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0079-word-search) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/SudhaRaniBisai/DSA-IN-JAVA/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
