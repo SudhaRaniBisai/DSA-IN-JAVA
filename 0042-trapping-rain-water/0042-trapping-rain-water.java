@@ -6,16 +6,17 @@ class Solution {
         int rmax=0;
         int water=0;
         while(l<r)
-        {
-            if(nums[l]<nums[r])
+        {     
+           
+            lmax=Math.max(lmax,nums[l]);
+             rmax=Math.max(rmax,nums[r]);
+            if(lmax<rmax)
             {
-                lmax=Math.max(lmax,nums[l]);
                 water=water+lmax-nums[l];
                 l++;
             }
             else
             {
-                rmax=Math.max(rmax,nums[r]);
                 water=water+rmax-nums[r];
                 r--;
             }
