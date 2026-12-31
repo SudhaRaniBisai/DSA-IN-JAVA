@@ -1,39 +1,29 @@
 class Solution {
     public long maximumSubarraySum(int[] nums, int k) {
-          HashMap<Integer, Integer> map = new HashMap<>();
-
-        long window = 0;
-        long maxSum = 0;
-
-        int left = 0;
-
-        for (int right = 0; right < nums.length; right++) {
-
-            window += nums[right];
-
-            map.put(nums[right],
-                map.getOrDefault(nums[right], 0) + 1);
-
-            // Maintain window size k
-            if (right - left + 1 > k) {
-
-                window -= nums[left];
-
-                map.put(nums[left], map.get(nums[left]) - 1);
-
-                if (map.get(nums[left]) == 0) {
-                    map.remove(nums[left]);
+        HashMap<Integer,Integer> map = new HashMap<>();
+        int l=0;
+        long window=0;
+        long sum=0;
+        for(int r=0;r<nums.length;r++)
+        {   
+            window=window+nums[r];
+            map.put(nums[r],map.getOrDefault(nums[r],0)+1);
+            if(r-l+1>k)
+            {
+                window=window-nums[l];
+                map.put(nums[l],map.getOrDefault(nums[l],0)-1);
+                if(map.get(nums[l])==0)
+                {
+                    map.remove(nums[l]);
                 }
-
-                left++;
+                l++;
             }
-
-            // Check distinct elements
-            if (right - left + 1 == k && map.size() == k) {
-                maxSum = Math.max(maxSum, window);
+            if(map.size()==k && r-l+1==k)
+            {
+                sum=Math.max(sum,window);
             }
         }
 
-        return maxSum;
+        return sum;
     }
 }
